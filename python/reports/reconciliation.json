@@ -1,0 +1,123 @@
+[
+  {
+    "season": 2016,
+    "scheduled": 267,
+    "results": 267,
+    "results_with_both_lines": 267,
+    "plays": 47651,
+    "latest_week": 21,
+    "eligible": 0,
+    "dropbacks": 20976,
+    "labeled_dropbacks": 0
+  },
+  {
+    "season": 2017,
+    "scheduled": 267,
+    "results": 267,
+    "results_with_both_lines": 267,
+    "plays": 47245,
+    "latest_week": 21,
+    "eligible": 0,
+    "dropbacks": 20345,
+    "labeled_dropbacks": 0
+  },
+  {
+    "season": 2018,
+    "scheduled": 267,
+    "results": 267,
+    "results_with_both_lines": 267,
+    "plays": 47109,
+    "latest_week": 21,
+    "eligible": 18393,
+    "dropbacks": 20652,
+    "labeled_dropbacks": 18315
+  },
+  {
+    "season": 2019,
+    "scheduled": 267,
+    "results": 267,
+    "results_with_both_lines": 267,
+    "plays": 47260,
+    "latest_week": 21,
+    "eligible": 18489,
+    "dropbacks": 20744,
+    "labeled_dropbacks": 18413
+  },
+  {
+    "season": 2020,
+    "scheduled": 269,
+    "results": 269,
+    "results_with_both_lines": 269,
+    "plays": 47705,
+    "latest_week": 21,
+    "eligible": 18927,
+    "dropbacks": 21089,
+    "labeled_dropbacks": 18842
+  },
+  {
+    "season": 2021,
+    "scheduled": 285,
+    "results": 285,
+    "results_with_both_lines": 285,
+    "plays": 49922,
+    "latest_week": 22,
+    "eligible": 19610,
+    "dropbacks": 21961,
+    "labeled_dropbacks": 19541
+  },
+  {
+    "season": 2022,
+    "scheduled": 284,
+    "results": 284,
+    "results_with_both_lines": 284,
+    "plays": 49434,
+    "latest_week": 22,
+    "eligible": 18975,
+    "dropbacks": 21354,
+    "labeled_dropbacks": 18912
+  },
+  {
+    "season": 2023,
+    "scheduled": 285,
+    "results": 285,
+    "results_with_both_lines": 285,
+    "plays": 49665,
+    "latest_week": 22,
+    "eligible": 22916,
+    "dropbacks": 21824,
+    "labeled_dropbacks": 21734
+  },
+  {
+    "season": 2024,
+    "scheduled": 285,
+    "results": 285,
+    "results_with_both_lines": 285,
+    "plays": 49492,
+    "latest_week": 22,
+    "eligible": 22408,
+    "dropbacks": 21140,
+    "labeled_dropbacks": 21092
+  },
+  {
+    "season": 2025,
+    "scheduled": 285,
+    "results": 285,
+    "results_with_both_lines": 285,
+    "plays": 48771,
+    "latest_week": 22,
+    "eligible": 22055,
+    "dropbacks": 20886,
+    "labeled_dropbacks": 20869
+  },
+  {
+    "season": 2026,
+    "scheduled": 272,
+    "results": 208,
+    "results_with_both_lines": 208,
+    "plays": 36228,
+    "latest_week": 14,
+    "eligible": 0,
+    "dropbacks": 15315,
+    "labeled_dropbacks": 0
+  }
+]

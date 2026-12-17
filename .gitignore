@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+.vercel/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.parquet
+python/raw/
+python/processed/
+python/*-log.txt
+*.part
+python/store/
+python/vintages/
+python/overrides.json

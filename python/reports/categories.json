@@ -1,0 +1,353 @@
+{
+  "defense_coverage_type": {
+    "2016": {},
+    "2017": {},
+    "2018": {
+      "2_MAN": 463,
+      "COVER_0": 701,
+      "COVER_1": 5292,
+      "COVER_2": 2302,
+      "COVER_3": 6287,
+      "COVER_4": 2055,
+      "COVER_6": 1197,
+      "PREVENT": 97
+    },
+    "2019": {
+      "2_MAN": 419,
+      "COVER_0": 842,
+      "COVER_1": 5603,
+      "COVER_2": 2498,
+      "COVER_3": 5508,
+      "COVER_4": 2315,
+      "COVER_6": 1218,
+      "PREVENT": 87
+    },
+    "2020": {
+      "2_MAN": 403,
+      "COVER_0": 949,
+      "COVER_1": 5130,
+      "COVER_2": 2524,
+      "COVER_3": 5933,
+      "COVER_4": 2566,
+      "COVER_6": 1347,
+      "PREVENT": 75
+    },
+    "2021": {
+      "2_MAN": 364,
+      "COVER_0": 915,
+      "COVER_1": 4623,
+      "COVER_2": 2679,
+      "COVER_3": 6414,
+      "COVER_4": 2854,
+      "COVER_6": 1676,
+      "PREVENT": 85
+    },
+    "2022": {
+      "2_MAN": 338,
+      "COVER_0": 801,
+      "COVER_1": 4302,
+      "COVER_2": 2696,
+      "COVER_3": 6040,
+      "COVER_4": 3078,
+      "COVER_6": 1633,
+      "PREVENT": 87
+    },
+    "2024": {
+      "2_MAN": 1701,
+      "BLOWN": 38,
+      "COMBO": 436,
+      "COVER_0": 1016,
+      "COVER_1": 8322,
+      "COVER_2": 4527,
+      "COVER_3": 3870,
+      "COVER_4": 1384,
+      "COVER_6": 778,
+      "COVER_9": 336
+    },
+    "2023": {
+      "2_MAN": 1397,
+      "BLOWN": 38,
+      "COMBO": 1233,
+      "COVER_0": 774,
+      "COVER_1": 7512,
+      "COVER_2": 3517,
+      "COVER_3": 4087,
+      "COVER_4": 2745,
+      "COVER_6": 1158,
+      "COVER_9": 455
+    },
+    "2025": {
+      "2_MAN": 1049,
+      "BLOWN": 25,
+      "COMBO": 77,
+      "COVER_0": 868,
+      "COVER_1": 5118,
+      "COVER_2": 5004,
+      "COVER_3": 5957,
+      "COVER_4": 2205,
+      "COVER_6": 1189,
+      "COVER_9": 563
+    }
+  },
+  "defense_man_zone_type": {
+    "2016": {},
+    "2017": {},
+    "2018": {
+      "MAN_COVERAGE": 6456,
+      "ZONE_COVERAGE": 11938
+    },
+    "2019": {
+      "MAN_COVERAGE": 6864,
+      "ZONE_COVERAGE": 11626
+    },
+    "2020": {
+      "MAN_COVERAGE": 6482,
+      "ZONE_COVERAGE": 12445
+    },
+    "2021": {
+      "MAN_COVERAGE": 5902,
+      "ZONE_COVERAGE": 13708
+    },
+    "2022": {
+      "MAN_COVERAGE": 5441,
+      "ZONE_COVERAGE": 13534
+    },
+    "2024": {
+      "MAN_COVERAGE": 11039,
+      "ZONE_COVERAGE": 11369
+    },
+    "2023": {
+      "MAN_COVERAGE": 9683,
+      "ZONE_COVERAGE": 13233
+    },
+    "2025": {
+      "MAN_COVERAGE": 7035,
+      "ZONE_COVERAGE": 15020
+    }
+  },
+  "route": {
+    "2016": {
+      "ANGLE": 747,
+      "CORNER": 822,
+      "CROSS": 2082,
+      "FLAT": 2665,
+      "GO": 4487,
+      "HITCH": 2205,
+      "IN": 161,
+      "OUT": 1276,
+      "POST": 1185,
+      "SCREEN": 1560,
+      "SLANT": 1498,
+      "WHEEL": 79
+    },
+    "2017": {
+      "ANGLE": 853,
+      "CORNER": 711,
+      "CROSS": 1953,
+      "FLAT": 2791,
+      "GO": 2655,
+      "HITCH": 3632,
+      "IN": 393,
+      "OUT": 1247,
+      "POST": 897,
+      "SCREEN": 1504,
+      "SLANT": 1249,
+      "WHEEL": 75
+    },
+    "2018": {
+      "ANGLE": 733,
+      "CORNER": 510,
+      "CROSS": 2174,
+      "FLAT": 2392,
+      "GO": 1841,
+      "HITCH": 2691,
+      "IN": 1179,
+      "OUT": 2488,
+      "POST": 933,
+      "SCREEN": 1662,
+      "SLANT": 1199,
+      "WHEEL": 124
+    },
+    "2019": {
+      "ANGLE": 638,
+      "CORNER": 494,
+      "CROSS": 2238,
+      "FLAT": 2406,
+      "GO": 1807,
+      "HITCH": 2899,
+      "IN": 1106,
+      "OUT": 2565,
+      "POST": 854,
+      "SCREEN": 1471,
+      "SLANT": 1167,
+      "WHEEL": 127
+    },
+    "2020": {
+      "ANGLE": 637,
+      "CORNER": 528,
+      "CROSS": 2414,
+      "FLAT": 2488,
+      "GO": 1753,
+      "HITCH": 2950,
+      "IN": 1164,
+      "OUT": 2528,
+      "POST": 869,
+      "SCREEN": 1496,
+      "SLANT": 1302,
+      "WHEEL": 85
+    },
+    "2021": {
+      "ANGLE": 723,
+      "CORNER": 546,
+      "CROSS": 2217,
+      "FLAT": 2590,
+      "GO": 1773,
+      "HITCH": 3198,
+      "IN": 1087,
+      "OUT": 2714,
+      "POST": 872,
+      "SCREEN": 1764,
+      "SLANT": 1365,
+      "WHEEL": 88
+    },
+    "2022": {
+      "ANGLE": 694,
+      "CORNER": 570,
+      "CROSS": 2076,
+      "FLAT": 2601,
+      "GO": 1775,
+      "HITCH": 2937,
+      "IN": 1178,
+      "OUT": 2528,
+      "POST": 854,
+      "SCREEN": 1711,
+      "SLANT": 1156,
+      "WHEEL": 96
+    },
+    "2024": {
+      "CORNER": 949,
+      "DEEP OUT": 1435,
+      "GO": 1683,
+      "HITCH/CURL": 3299,
+      "IN/DIG": 1760,
+      "POST": 838,
+      "QUICK OUT": 3462,
+      "SCREEN": 1995,
+      "SHALLOW CROSS/DRAG": 1286,
+      "SLANT": 1085,
+      "SWING": 891,
+      "TEXAS/ANGLE": 198,
+      "WHEEL": 229
+    },
+    "2023": {
+      "CORNER": 766,
+      "DEEP OUT": 1335,
+      "GO": 1642,
+      "HITCH/CURL": 3251,
+      "IN/DIG": 1819,
+      "POST": 840,
+      "QUICK OUT": 3785,
+      "SCREEN": 2224,
+      "SHALLOW CROSS/DRAG": 1343,
+      "SLANT": 1326,
+      "SWING": 768,
+      "TEXAS/ANGLE": 216,
+      "WHEEL": 301
+    },
+    "2025": {
+      "CORNER": 803,
+      "DEEP OUT": 1396,
+      "GO": 1690,
+      "HITCH/CURL": 3363,
+      "IN/DIG": 1653,
+      "POST": 1100,
+      "QUICK OUT": 3475,
+      "SCREEN": 1680,
+      "SHALLOW CROSS/DRAG": 1244,
+      "SLANT": 1158,
+      "SWING": 979,
+      "TEXAS/ANGLE": 156,
+      "WHEEL": 174
+    }
+  },
+  "offense_formation": {
+    "2016": {
+      "EMPTY": 2837,
+      "I_FORM": 3694,
+      "JUMBO": 435,
+      "PISTOL": 1294,
+      "SHOTGUN": 18461,
+      "SINGLEBACK": 8118,
+      "WILDCAT": 161
+    },
+    "2017": {
+      "EMPTY": 2743,
+      "I_FORM": 4268,
+      "JUMBO": 395,
+      "PISTOL": 513,
+      "SHOTGUN": 17536,
+      "SINGLEBACK": 9107,
+      "WILDCAT": 126
+    },
+    "2018": {
+      "EMPTY": 2839,
+      "I_FORM": 3285,
+      "JUMBO": 357,
+      "PISTOL": 655,
+      "SHOTGUN": 18633,
+      "SINGLEBACK": 8637,
+      "WILDCAT": 88
+    },
+    "2019": {
+      "EMPTY": 2957,
+      "I_FORM": 3092,
+      "JUMBO": 351,
+      "PISTOL": 1113,
+      "SHOTGUN": 18686,
+      "SINGLEBACK": 8844,
+      "WILDCAT": 89
+    },
+    "2020": {
+      "EMPTY": 3307,
+      "I_FORM": 2760,
+      "JUMBO": 401,
+      "PISTOL": 1143,
+      "SHOTGUN": 19134,
+      "SINGLEBACK": 8564,
+      "WILDCAT": 135
+    },
+    "2021": {
+      "EMPTY": 3523,
+      "I_FORM": 2352,
+      "JUMBO": 370,
+      "PISTOL": 1039,
+      "SHOTGUN": 20063,
+      "SINGLEBACK": 9524,
+      "WILDCAT": 150
+    },
+    "2022": {
+      "EMPTY": 3028,
+      "I_FORM": 2238,
+      "JUMBO": 317,
+      "PISTOL": 1584,
+      "SHOTGUN": 20438,
+      "SINGLEBACK": 8919,
+      "WILDCAT": 268
+    },
+    "2024": {
+      "PISTOL": 3397,
+      "SHOTGUN": 22859,
+      "UNDER CENTER": 10426
+    },
+    "2023": {
+      "PISTOL": 1458,
+      "SHOTGUN": 25459,
+      "UNDER CENTER": 10042
+    },
+    "2025": {
+      "PISTOL": 1704,
+      "SHOTGUN": 22227,
+      "UNDER CENTER": 12145
+    }
+  }
+}

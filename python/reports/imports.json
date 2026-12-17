@@ -1,0 +1,862 @@
+[
+  {
+    "dataset": "schedules",
+    "file": "games.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
+    "upstream": "2026-12-17T22:15:55Z",
+    "asset": 898097569,
+    "rows": 7548,
+    "retrieved": "2026-12-17T22:26:09+00:00",
+    "sha256": "9b27f50debd0dcdc832954d48e70fa6927655409c2db6b89ffa87418006cc7a0"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2016.parquet",
+    "upstream": "2023-12-19T05:50:06Z",
+    "asset": 141398933,
+    "rows": 48434,
+    "retrieved": "2026-12-17T22:26:10+00:00",
+    "sha256": "233e917c01dfa844d60fbfd4ce5ee1ccec42ea7b93e891ca99a125eec8994ad3"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2017.parquet",
+    "upstream": "2023-12-19T05:57:32Z",
+    "asset": 141399384,
+    "rows": 47998,
+    "retrieved": "2026-12-17T22:26:10+00:00",
+    "sha256": "60c0dba6679bf4d8f59631c0b5947891c7e10c1ad7eb346fe7b1592c412aa22d"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2018.parquet",
+    "upstream": "2023-12-19T06:04:53Z",
+    "asset": 141399862,
+    "rows": 47875,
+    "retrieved": "2026-12-17T22:26:10+00:00",
+    "sha256": "0feb836f3535bbcabb47188f2fe9383e51f71511ce02fe0e9e192548b9df3af6"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2019.parquet",
+    "upstream": "2023-12-19T06:12:05Z",
+    "asset": 141400568,
+    "rows": 48034,
+    "retrieved": "2026-12-17T22:26:17+00:00",
+    "sha256": "b58307e819006d8059a765718ed1a961cc6d14d708fdb46103a54aa99f09185e"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2020.parquet",
+    "upstream": "2023-12-19T06:19:31Z",
+    "asset": 141401408,
+    "rows": 48513,
+    "retrieved": "2026-12-17T22:26:17+00:00",
+    "sha256": "c133cc96f5f1efd288fb57ba43d11a763a9effc7b23d5d61f1053ff4760c4bb9"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2021.parquet",
+    "upstream": "2023-12-19T06:27:15Z",
+    "asset": 141402215,
+    "rows": 50714,
+    "retrieved": "2026-12-17T22:26:17+00:00",
+    "sha256": "bdff2bea5ac70e558c5855fdf91fc7bbd32e59e9dde08f9d258a05e9283c7a4b"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2022.parquet",
+    "upstream": "2023-12-19T06:34:57Z",
+    "asset": 141402929,
+    "rows": 50150,
+    "retrieved": "2026-12-17T22:26:17+00:00",
+    "sha256": "8b6d500e81208d836aa6441c45bb5c4dd3163de70b80b8636a52b86c142f1b21"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2024.parquet",
+    "upstream": "2025-09-04T10:24:48Z",
+    "asset": 289570938,
+    "rows": 45919,
+    "retrieved": "2026-12-17T22:26:24+00:00",
+    "sha256": "750509ab8798300c90aba646bea13b2a28ccdfda41f6d40b549fee341ec6f48b"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2023.parquet",
+    "upstream": "2025-09-04T10:25:29Z",
+    "asset": 289571109,
+    "rows": 46168,
+    "retrieved": "2026-12-17T22:26:24+00:00",
+    "sha256": "8e3a34750bb07f3d62f9fe0c8d34551f8e1946b22463a167447d7ec4bb47c844"
+  },
+  {
+    "dataset": "pbp_participation",
+    "file": "pbp_participation_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp_participation/pbp_participation_2025.parquet",
+    "upstream": "2026-02-10T18:54:07Z",
+    "asset": 353763511,
+    "rows": 45184,
+    "retrieved": "2026-12-17T22:26:24+00:00",
+    "sha256": "2d35b1a3e97e44227f714e67e889f8fba051372e90e60065c269c0d6a44ba46a"
+  },
+  {
+    "dataset": "ftn_charting",
+    "file": "ftn_charting_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2022.parquet",
+    "upstream": "2026-12-17T14:49:31Z",
+    "asset": 896296841,
+    "rows": 41643,
+    "retrieved": "2026-12-17T22:26:24+00:00",
+    "sha256": "dc5769557c4cece7d69ce635243f98050a4f94e94cafe6f339cc91a6dafd58a3"
+  },
+  {
+    "dataset": "ftn_charting",
+    "file": "ftn_charting_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2023.parquet",
+    "upstream": "2026-12-17T14:49:33Z",
+    "asset": 896296980,
+    "rows": 48225,
+    "retrieved": "2026-12-17T22:26:30+00:00",
+    "sha256": "71d56243f224ada87b9ff9c1427accfb16ab18155afbcdc6c5af11786f3ff603"
+  },
+  {
+    "dataset": "ftn_charting",
+    "file": "ftn_charting_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2024.parquet",
+    "upstream": "2026-12-17T14:49:36Z",
+    "asset": 896297122,
+    "rows": 48031,
+    "retrieved": "2026-12-17T22:26:31+00:00",
+    "sha256": "534a84ab867191b59bd79dd5060edcfab4f99b09f45d03b618b2e678bfe23d0c"
+  },
+  {
+    "dataset": "ftn_charting",
+    "file": "ftn_charting_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2025.parquet",
+    "upstream": "2026-12-17T14:49:38Z",
+    "asset": 896297261,
+    "rows": 47316,
+    "retrieved": "2026-12-17T22:26:31+00:00",
+    "sha256": "b60648b212f79c8833627bd311d725b615f3aec2b0f8e5f34995b0c707ab2388"
+  },
+  {
+    "dataset": "ftn_charting",
+    "file": "ftn_charting_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.parquet",
+    "upstream": "2026-12-17T14:49:40Z",
+    "asset": 896297391,
+    "rows": 35170,
+    "retrieved": "2026-12-17T22:26:31+00:00",
+    "sha256": "0288573371039ffb4283d0b2bdc26c1c7762b8bc3e1351644075571b8e2efa4c"
+  },
+  {
+    "dataset": "nextgen_stats",
+    "file": "ngs_passing.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.parquet",
+    "upstream": "2026-12-17T14:13:25Z",
+    "asset": 896144452,
+    "rows": 6387,
+    "retrieved": "2026-12-17T22:26:37+00:00",
+    "sha256": "662d7ed0ff4ccfc30a9eb179bb7414e190264688567d681bf6ae8f198d42dcc7"
+  },
+  {
+    "dataset": "nextgen_stats",
+    "file": "ngs_rushing.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.parquet",
+    "upstream": "2026-12-17T14:13:29Z",
+    "asset": 896144643,
+    "rows": 6525,
+    "retrieved": "2026-12-17T22:26:38+00:00",
+    "sha256": "ffde9523fcba5971cb58fde78ae02f533a8437ef6a638530d7806c3587214a46"
+  },
+  {
+    "dataset": "nextgen_stats",
+    "file": "ngs_receiving.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.parquet",
+    "upstream": "2026-12-17T14:13:33Z",
+    "asset": 896144851,
+    "rows": 15802,
+    "retrieved": "2026-12-17T22:26:38+00:00",
+    "sha256": "b8b5a780124506b5f6ff39e4b7456819bf12a2d8386c9c88bbec6b053a000fc2"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2016.parquet",
+    "upstream": "2022-07-26T05:23:04Z",
+    "asset": 72691304,
+    "rows": 5115,
+    "retrieved": "2026-12-17T22:26:38+00:00",
+    "sha256": "722c3bf546c7b52a39be6a79430a79e0d37ad2a2bd9b6a1af7dd4380f91d4456"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2017.parquet",
+    "upstream": "2022-07-26T05:23:11Z",
+    "asset": 72691310,
+    "rows": 5104,
+    "retrieved": "2026-12-17T22:26:44+00:00",
+    "sha256": "e238d9eaf07925e056131dd331f2263dd5ba7ca566d064097c36d3f87919387d"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2018.parquet",
+    "upstream": "2022-07-26T05:23:17Z",
+    "asset": 72691321,
+    "rows": 5133,
+    "retrieved": "2026-12-17T22:26:44+00:00",
+    "sha256": "4898a2ad8645bab44548ecd62db3017ec94fb02474123e36c4756ab6b12162a1"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2019.parquet",
+    "upstream": "2022-07-26T05:23:23Z",
+    "asset": 72691331,
+    "rows": 5392,
+    "retrieved": "2026-12-17T22:26:44+00:00",
+    "sha256": "eb8d404d5399d13660c507c131d6c5dd80a1e01068e5efa4d04b83398fce6752"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2020.parquet",
+    "upstream": "2022-07-26T05:23:29Z",
+    "asset": 72691339,
+    "rows": 5661,
+    "retrieved": "2026-12-17T22:26:44+00:00",
+    "sha256": "88a97eb297a2a247ee96c08188517ce65d96e17be650037b1f405af9131f3827"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2021.parquet",
+    "upstream": "2022-08-31T07:37:32Z",
+    "asset": 76393257,
+    "rows": 5587,
+    "retrieved": "2026-12-17T22:26:50+00:00",
+    "sha256": "014d43e06d7385625df390bec93492d0f32f1f5ebae6f0e1a266dc87a1b9c208"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2022.parquet",
+    "upstream": "2023-08-31T07:14:27Z",
+    "asset": 123900179,
+    "rows": 5682,
+    "retrieved": "2026-12-17T22:26:50+00:00",
+    "sha256": "4fb3bdedde6a386dc2d73170e871733a82138129d2beb2ba01be321f1717fd9b"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2023.parquet",
+    "upstream": "2024-09-04T07:15:42Z",
+    "asset": 190301558,
+    "rows": 5599,
+    "retrieved": "2026-12-17T22:26:50+00:00",
+    "sha256": "1787833ce287dffd0fcddab062c3c56e92cb1391c84b00f0690fc47e0acb96f8"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2024.parquet",
+    "upstream": "2025-02-13T07:16:35Z",
+    "asset": 228754158,
+    "rows": 6215,
+    "retrieved": "2026-12-17T22:26:51+00:00",
+    "sha256": "e671b4b0848d24e0b0ce019347a855535b405bade8133ca213be48293b8f3289"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2025.parquet",
+    "upstream": "2026-09-07T12:23:41Z",
+    "asset": 548747651,
+    "rows": 6068,
+    "retrieved": "2026-12-17T22:26:57+00:00",
+    "sha256": "c954aa69f9b0021c2429a7760505ff9bb19f313862a277b899da319f9e2ade14"
+  },
+  {
+    "dataset": "injuries",
+    "file": "injuries_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
+    "upstream": "2026-12-17T17:01:14Z",
+    "asset": 896848738,
+    "rows": 4789,
+    "retrieved": "2026-12-17T22:26:57+00:00",
+    "sha256": "7519d757de86f6a10080bc75b1502d9c0bfa01f4fc6db1745ae39579d379ca6f"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2016.parquet",
+    "upstream": "2024-08-04T21:39:10Z",
+    "asset": 183865629,
+    "rows": 36612,
+    "retrieved": "2026-12-17T22:26:57+00:00",
+    "sha256": "599bc7b5c635acb48cd3f8370ff7735ac37a77cb97dc110d576eacb2ab8415ee"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2017.parquet",
+    "upstream": "2024-08-04T21:40:26Z",
+    "asset": 183865817,
+    "rows": 36620,
+    "retrieved": "2026-12-17T22:26:57+00:00",
+    "sha256": "31c300fde695203729885ffa0e112bb26e300712c2d89c778cfd4da75e860250"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2018.parquet",
+    "upstream": "2024-08-04T21:41:41Z",
+    "asset": 183865947,
+    "rows": 36560,
+    "retrieved": "2026-12-17T22:27:03+00:00",
+    "sha256": "55ab28dbf482f3d52d2fa1033f07424baab2af9592dc411bdad991c589cc24c0"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2019.parquet",
+    "upstream": "2024-08-04T21:42:56Z",
+    "asset": 183866260,
+    "rows": 36308,
+    "retrieved": "2026-12-17T22:27:03+00:00",
+    "sha256": "632a7f23d14788b12db655c2999e38ece75ea537c1266c80bd045a88f71798e2"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2020.parquet",
+    "upstream": "2024-08-04T21:44:12Z",
+    "asset": 183866399,
+    "rows": 36168,
+    "retrieved": "2026-12-17T22:27:03+00:00",
+    "sha256": "b90a73bae3b5c3ef65e062d968876a817d59b0fc24aa194f087f441f690e6e57"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2021.parquet",
+    "upstream": "2024-08-04T21:45:30Z",
+    "asset": 183866675,
+    "rows": 37487,
+    "retrieved": "2026-12-17T22:27:04+00:00",
+    "sha256": "3eb6d5cfa0efb5f2d27073fdad138982e01cfb3f76b97d41b082d8a3b83945fd"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2022.parquet",
+    "upstream": "2024-08-04T21:46:50Z",
+    "asset": 183867037,
+    "rows": 37780,
+    "retrieved": "2026-12-17T22:27:09+00:00",
+    "sha256": "69a5e285f0f0c6d07708ce34808e92210198bb2f6b42b5f53479f8b2a3796466"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2023.parquet",
+    "upstream": "2024-08-04T21:48:08Z",
+    "asset": 183867173,
+    "rows": 37327,
+    "retrieved": "2026-12-17T22:27:10+00:00",
+    "sha256": "cb80c7504af97df332f51756a3a3961e92a431af241aafef642e450a27694f72"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2024.parquet",
+    "upstream": "2025-02-13T07:32:56Z",
+    "asset": 228756758,
+    "rows": 37312,
+    "retrieved": "2026-12-17T22:27:10+00:00",
+    "sha256": "c2b89f53de83f39471d7968989de87522476af4fa77da616cecd102a6b1b1b9e"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2025.parquet",
+    "upstream": "2026-03-14T07:32:28Z",
+    "asset": 373640609,
+    "rows": 554215,
+    "retrieved": "2026-12-17T22:27:10+00:00",
+    "sha256": "748f881522e1eca8a66570a95deab873a714ab5d8503639791d0ff15c09175f2"
+  },
+  {
+    "dataset": "depth_charts",
+    "file": "depth_charts_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.parquet",
+    "upstream": "2026-12-17T17:01:14Z",
+    "asset": 896848672,
+    "rows": 918192,
+    "retrieved": "2026-12-17T22:27:17+00:00",
+    "sha256": "3e8aa1eefbfedf2fce6d392e52848c0a65b8e17576031185128a3b95cbfa5e16"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2016.parquet",
+    "upstream": "2025-10-06T06:50:53Z",
+    "asset": 300999907,
+    "rows": 23890,
+    "retrieved": "2026-12-17T22:27:17+00:00",
+    "sha256": "f941562d34ad8c26acbf7a89b92156b863b4712af59592f839389ee5236e3212"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2017.parquet",
+    "upstream": "2025-10-06T06:50:57Z",
+    "asset": 300999921,
+    "rows": 23862,
+    "retrieved": "2026-12-17T22:27:17+00:00",
+    "sha256": "c287551890b55b209a5a175b4cd328d2ed396c653a727c2c8b9ebb43954a1400"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2018.parquet",
+    "upstream": "2025-10-06T06:51:00Z",
+    "asset": 300999937,
+    "rows": 23877,
+    "retrieved": "2026-12-17T22:27:17+00:00",
+    "sha256": "fa5614921d28b53300ca6c692bbf249f3b742bb414a72d919a387781339d0b22"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2019.parquet",
+    "upstream": "2025-10-06T06:51:03Z",
+    "asset": 300999957,
+    "rows": 23862,
+    "retrieved": "2026-12-17T22:27:23+00:00",
+    "sha256": "3f6405b8123dd66d4249bd5664db5b3f9a2af71488de6c22d5e1762e138d83aa"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2021.parquet",
+    "upstream": "2025-10-06T06:51:10Z",
+    "asset": 300999987,
+    "rows": 26468,
+    "retrieved": "2026-12-17T22:27:23+00:00",
+    "sha256": "34ae906398b2b72da3b69966cb5404a09dc643d496b529be4d9ffe9095e02206"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2022.parquet",
+    "upstream": "2025-10-06T06:51:13Z",
+    "asset": 301000003,
+    "rows": 26381,
+    "retrieved": "2026-12-17T22:27:23+00:00",
+    "sha256": "97aa647e30f2c81ca266e0eeb90e90207310f1367fb048e80228423352f601da"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2023.parquet",
+    "upstream": "2025-10-06T06:51:17Z",
+    "asset": 301000071,
+    "rows": 26540,
+    "retrieved": "2026-12-17T22:27:24+00:00",
+    "sha256": "cc55b4121f59c921a8b3afba2b2a8fc404d507987a4c4558dc47c021b5f2bdc0"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2024.parquet",
+    "upstream": "2025-10-06T06:51:20Z",
+    "asset": 301000083,
+    "rows": 26615,
+    "retrieved": "2026-12-17T22:27:30+00:00",
+    "sha256": "1f1cc6920fb6d8ad503674388ac175a9088b7bc55107f5d3d9f8f5002f1a90bc"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2020.parquet",
+    "upstream": "2026-09-24T12:50:26Z",
+    "asset": 585953289,
+    "rows": 24999,
+    "retrieved": "2026-12-17T22:27:30+00:00",
+    "sha256": "ca833503058c681c430f4593170d387b5c2d5601af8138dc2d8e135903907fbc"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2025.parquet",
+    "upstream": "2026-09-24T12:50:31Z",
+    "asset": 585953424,
+    "rows": 26613,
+    "retrieved": "2026-12-17T22:27:30+00:00",
+    "sha256": "4bd2084bce34fb4effc5a28d9d3488edc8ab9e8f0690469bebfce53ccfbc87b9"
+  },
+  {
+    "dataset": "snap_counts",
+    "file": "snap_counts_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
+    "upstream": "2026-12-15T12:01:08Z",
+    "asset": 884909368,
+    "rows": 19416,
+    "retrieved": "2026-12-17T22:27:30+00:00",
+    "sha256": "a3b748530bcbe4e0244e3792c21b3fabe17f97d224e4789e94456db37bb556b7"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2016.parquet",
+    "upstream": "2026-12-11T11:21:41Z",
+    "asset": 865064630,
+    "rows": 3061,
+    "retrieved": "2026-12-17T22:27:37+00:00",
+    "sha256": "df9aa1b5a7a5f24154d6937afb57e4bed0dea9a0057c1a61895d5ca6b75b0a5d"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2017.parquet",
+    "upstream": "2026-12-11T11:21:47Z",
+    "asset": 865065082,
+    "rows": 3082,
+    "retrieved": "2026-12-17T22:27:37+00:00",
+    "sha256": "699ac9395c4f22475300f44132b81f17a7aba176106ff0b0720863cf2337cf51"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2023.parquet",
+    "upstream": "2026-12-11T11:22:33Z",
+    "asset": 865067739,
+    "rows": 3090,
+    "retrieved": "2026-12-17T22:27:37+00:00",
+    "sha256": "db5ee5072a0508317372bc48ecd6d00e8f4013ebed3a99fa701986f156581fca"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2025.parquet",
+    "upstream": "2026-12-11T12:55:44Z",
+    "asset": 865399946,
+    "rows": 3140,
+    "retrieved": "2026-12-17T22:27:37+00:00",
+    "sha256": "a693481490f21e4bc460939e532b03b3fd471fa046c94282a8063aac9de08921"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2018.parquet",
+    "upstream": "2026-12-11T12:59:34Z",
+    "asset": 865412911,
+    "rows": 3142,
+    "retrieved": "2026-12-17T22:27:43+00:00",
+    "sha256": "b06a59e9a0b3049de7be863dbaaff1dc2aa43258380475c27590d6c653ce0933"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2019.parquet",
+    "upstream": "2026-12-11T13:05:54Z",
+    "asset": 865434760,
+    "rows": 3113,
+    "retrieved": "2026-12-17T22:27:43+00:00",
+    "sha256": "5bba7b6e53c12754a660204adb0e3df73341454faeade74084138af9a5bad73b"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2020.parquet",
+    "upstream": "2026-12-11T13:06:02Z",
+    "asset": 865435238,
+    "rows": 3068,
+    "retrieved": "2026-12-17T22:27:43+00:00",
+    "sha256": "fa34ea2adbcf2bf3eee0de03b9f1fa95e33f02e43e9bc789e6e94aeef61bbbee"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2021.parquet",
+    "upstream": "2026-12-11T13:06:09Z",
+    "asset": 865435652,
+    "rows": 2961,
+    "retrieved": "2026-12-17T22:27:43+00:00",
+    "sha256": "2006feb95fbfd3d2a2b64a0a82e5ad7ab9924f8178d2ae7ab455eafbec6acee2"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2022.parquet",
+    "upstream": "2026-12-11T13:06:17Z",
+    "asset": 865436099,
+    "rows": 3134,
+    "retrieved": "2026-12-17T22:27:50+00:00",
+    "sha256": "cea7bdae29c4339429890bb5da4ec7ebb772c87dcf6ab9b2c775024558806d3d"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2024.parquet",
+    "upstream": "2026-12-11T13:06:26Z",
+    "asset": 865436620,
+    "rows": 3216,
+    "retrieved": "2026-12-17T22:27:50+00:00",
+    "sha256": "48af9e19079937c715e366600270cf6bc81f118b9ae48cce7c8b243595ec4026"
+  },
+  {
+    "dataset": "rosters",
+    "file": "roster_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
+    "upstream": "2026-12-17T17:03:17Z",
+    "asset": 896857022,
+    "rows": 3101,
+    "retrieved": "2026-12-17T22:27:50+00:00",
+    "sha256": "6768a70774059b6e659f3254bc2e51853be72a47e082b429e1bc48e4d7ba37a4"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2016.parquet",
+    "upstream": "2026-12-17T13:02:54Z",
+    "asset": 895864988,
+    "rows": 17531,
+    "retrieved": "2026-12-17T22:27:50+00:00",
+    "sha256": "915c8c193cd8bc82eacc58faf350784d4b6b627423c9b962a08512c24020e8c9"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2017.parquet",
+    "upstream": "2026-12-17T13:03:22Z",
+    "asset": 895866877,
+    "rows": 17456,
+    "retrieved": "2026-12-17T22:27:56+00:00",
+    "sha256": "32edc113425bdcd3059c30bf07c313f1fb612633bafb25d90d02995d4f1c8c85"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2018.parquet",
+    "upstream": "2026-12-17T13:03:30Z",
+    "asset": 895867458,
+    "rows": 17393,
+    "retrieved": "2026-12-17T22:27:57+00:00",
+    "sha256": "4e11c14cc35fdfd3ff121faa4e5c5161fb87d6aa5a35866fe83dd0c33395fd26"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2019.parquet",
+    "upstream": "2026-12-17T13:03:49Z",
+    "asset": 895868656,
+    "rows": 17341,
+    "retrieved": "2026-12-17T22:27:57+00:00",
+    "sha256": "762918e87f54b4f897a9399bf66c770959ade6f00c8318f349852ed7f1fb345f"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2020.parquet",
+    "upstream": "2026-12-17T13:04:32Z",
+    "asset": 895871281,
+    "rows": 17581,
+    "retrieved": "2026-12-17T22:27:57+00:00",
+    "sha256": "f00bde939f29ad16e4805091fe43e524ba6572286b8563de06b883f2578823c2"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2021.parquet",
+    "upstream": "2026-12-17T13:04:37Z",
+    "asset": 895871584,
+    "rows": 18947,
+    "retrieved": "2026-12-17T22:28:03+00:00",
+    "sha256": "fa5731c5300011b7ba03025bd94f6b80b5097da534b6df2e1ca90bca7a524fb9"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2022.parquet",
+    "upstream": "2026-12-17T13:04:40Z",
+    "asset": 895871764,
+    "rows": 18809,
+    "retrieved": "2026-12-17T22:28:04+00:00",
+    "sha256": "7c2951f5954903383b03b2584f26d745ab3393ba4556fabae682c2b2dd264a5e"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2023.parquet",
+    "upstream": "2026-12-17T13:05:12Z",
+    "asset": 895873821,
+    "rows": 18621,
+    "retrieved": "2026-12-17T22:28:04+00:00",
+    "sha256": "09ffdd9092bd806c312c019b673be59747fa7227a4ecd70fd62b467d58ece4c7"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
+    "upstream": "2026-12-17T13:05:57Z",
+    "asset": 895877267,
+    "rows": 14405,
+    "retrieved": "2026-12-17T22:28:04+00:00",
+    "sha256": "bb090913947441057821013d8b72f6d8ff6c337c047066d1b16cc17720e05e46"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.parquet",
+    "upstream": "2026-12-17T13:05:59Z",
+    "asset": 895877410,
+    "rows": 19400,
+    "retrieved": "2026-12-17T22:28:10+00:00",
+    "sha256": "2abb332bd3840b97e2e954deafc9a58b34056891cd55d905625ddd0508be1ad2"
+  },
+  {
+    "dataset": "stats_player",
+    "file": "stats_player_week_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2024.parquet",
+    "upstream": "2026-12-17T13:06:05Z",
+    "asset": 895877923,
+    "rows": 18961,
+    "retrieved": "2026-12-17T22:28:11+00:00",
+    "sha256": "92ca62e9b14c3b3e8c33f8fd18e39ae0ffca73ab6182e6d6a6d97eee18207642"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2016.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2016.parquet",
+    "upstream": "2026-11-28T19:09:44Z",
+    "asset": 805677125,
+    "rows": 47651,
+    "retrieved": "2026-12-17T22:28:13+00:00",
+    "sha256": "0fa69436e248032c79a9f7bc501d56290f898a3fa7dc325504d30353cd0b214a"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2017.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2017.parquet",
+    "upstream": "2026-11-28T19:10:07Z",
+    "asset": 805678087,
+    "rows": 47245,
+    "retrieved": "2026-12-17T22:28:13+00:00",
+    "sha256": "541d29478cba85a2195e87ef094463323ab00af43e3c45b1ae7a33a0cc5b4556"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2018.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2018.parquet",
+    "upstream": "2026-11-28T19:10:19Z",
+    "asset": 805678630,
+    "rows": 47109,
+    "retrieved": "2026-12-17T22:28:19+00:00",
+    "sha256": "b9a85aabe57a8a1a2eb18217ff7f78847be845685fab043d0e7defd0155ecdc8"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2019.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2019.parquet",
+    "upstream": "2026-11-28T19:10:55Z",
+    "asset": 805680301,
+    "rows": 47260,
+    "retrieved": "2026-12-17T22:28:20+00:00",
+    "sha256": "d9afaaeb72d94c65a46ead4becc3ad3544441a0f563cc5973661d274e09f9bf6"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2020.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.parquet",
+    "upstream": "2026-11-28T19:11:26Z",
+    "asset": 805681701,
+    "rows": 47705,
+    "retrieved": "2026-12-17T22:28:21+00:00",
+    "sha256": "c45d9d1c766a36c1fa2cf6264429efef943e51b542b0b6af4733417319860608"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2021.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.parquet",
+    "upstream": "2026-12-17T17:03:16Z",
+    "asset": 896856881,
+    "rows": 49922,
+    "retrieved": "2026-12-17T22:28:22+00:00",
+    "sha256": "bb2cd57383ede34c0165b2518f440caaba2869b17cd500b644f648b1f087b8b3"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2022.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.parquet",
+    "upstream": "2026-12-17T17:03:15Z",
+    "asset": 896856893,
+    "rows": 49434,
+    "retrieved": "2026-12-17T22:28:28+00:00",
+    "sha256": "40003f1fa5426a895f7b2f32149d002d4216174cb710a78aefcfe6912c09f5ae"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2025.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet",
+    "upstream": "2026-12-17T17:03:18Z",
+    "asset": 896856943,
+    "rows": 48771,
+    "retrieved": "2026-12-17T22:28:28+00:00",
+    "sha256": "20c6546c9072a0ef710a8ec06af6350ddd4f3cc486cdb9038721126f1b659d34"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2026.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+    "upstream": "2026-12-17T17:03:18Z",
+    "asset": 896857077,
+    "rows": 36228,
+    "retrieved": "2026-12-17T22:28:30+00:00",
+    "sha256": "4be2d2dab66c869dd31f12f90ea7a0584f697e6d0f8ae69bcb3e95fcd42e3c4b"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2023.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.parquet",
+    "upstream": "2026-12-17T17:03:26Z",
+    "asset": 896857334,
+    "rows": 49665,
+    "retrieved": "2026-12-17T22:28:31+00:00",
+    "sha256": "c7517612f37c288c9eea34a81c42d018a10a49384612e2654c3e5c7e04b431ab"
+  },
+  {
+    "dataset": "pbp",
+    "file": "play_by_play_2024.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.parquet",
+    "upstream": "2026-12-17T17:03:47Z",
+    "asset": 896858931,
+    "rows": 49492,
+    "retrieved": "2026-12-17T22:28:36+00:00",
+    "sha256": "6f7b52fc4f6091f115a43601bbc1bc281fc05be46460a418e4070d97dd462893"
+  },
+  {
+    "dataset": "players",
+    "file": "players.parquet",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.parquet",
+    "upstream": "2026-12-17T15:33:34Z",
+    "asset": 896483331,
+    "rows": 26513,
+    "retrieved": "2026-12-17T22:28:36+00:00",
+    "sha256": "87809a58dbeaa885ab20b24a25a8b49cfa77452fdd89c1805013fe770e906159"
+  }
+]

@@ -1,0 +1,602 @@
+{
+  "checked": "2026-12-17T22:31:25+00:00",
+  "generated": "2026-12-17T22:32:09+00:00",
+  "files": 86,
+  "processed": 86,
+  "tables": [
+    {
+      "name": "Depth charts",
+      "seasons": "2016\u20132026",
+      "rows": 1804581,
+      "complete": 98.865,
+      "excess": 6043,
+      "updated": "2026-12-17T22:27:17+00:00",
+      "frequency": "Daily"
+    },
+    {
+      "name": "FTN",
+      "seasons": "2022\u20132026",
+      "rows": 220385,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:31+00:00",
+      "frequency": "Several times daily in season"
+    },
+    {
+      "name": "Injuries",
+      "seasons": "2016\u20132026",
+      "rows": 60345,
+      "complete": 100.0,
+      "excess": 2,
+      "updated": "2026-12-17T22:26:57+00:00",
+      "frequency": "Daily in season"
+    },
+    {
+      "name": "NGS passing",
+      "seasons": "2016\u20132026",
+      "rows": 6387,
+      "complete": 99.875,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:37+00:00",
+      "frequency": "Nightly in season"
+    },
+    {
+      "name": "NGS receiving",
+      "seasons": "2016\u20132026",
+      "rows": 15802,
+      "complete": 99.905,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:38+00:00",
+      "frequency": "Nightly in season"
+    },
+    {
+      "name": "NGS rushing",
+      "seasons": "2016\u20132026",
+      "rows": 6525,
+      "complete": 99.893,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:38+00:00",
+      "frequency": "Nightly in season"
+    },
+    {
+      "name": "Participation",
+      "seasons": "2016\u20132025",
+      "rows": 478989,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:24+00:00",
+      "frequency": "After postseason since 2023; earlier NGS archive"
+    },
+    {
+      "name": "Play by play",
+      "seasons": "2016\u20132026",
+      "rows": 520482,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:28:36+00:00",
+      "frequency": "After game windows; recheck Thursday"
+    },
+    {
+      "name": "Player crosswalk",
+      "seasons": "Reference",
+      "rows": 26513,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:28:36+00:00",
+      "frequency": "Unknown"
+    },
+    {
+      "name": "Rosters",
+      "seasons": "2016\u20132026",
+      "rows": 34108,
+      "complete": 99.962,
+      "excess": 0,
+      "updated": "2026-12-17T22:27:50+00:00",
+      "frequency": "Daily workflow"
+    },
+    {
+      "name": "Schedules",
+      "seasons": "2016\u20132026",
+      "rows": 3033,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:26:09+00:00",
+      "frequency": "On changes, minutes on game days"
+    },
+    {
+      "name": "Snaps",
+      "seasons": "2016\u20132026",
+      "rows": 272523,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:27:30+00:00",
+      "frequency": "Several times daily in season"
+    },
+    {
+      "name": "Weekly stats",
+      "seasons": "2016\u20132026",
+      "rows": 196445,
+      "complete": 100.0,
+      "excess": 0,
+      "updated": "2026-12-17T22:28:11+00:00",
+      "frequency": "After game windows"
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "Coverage family",
+      "source": "Participation",
+      "column": "defense_coverage_type",
+      "seasons": "2018\u20132025",
+      "missing": 66.226,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Charted family, not presnap safety positions. Taxonomy changes in 2023."
+    },
+    {
+      "metric": "Man versus zone",
+      "source": "Participation",
+      "column": "defense_man_zone_type",
+      "seasons": "2018\u20132025",
+      "missing": 66.226,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Unclassified and blank values are missing."
+    },
+    {
+      "metric": "Defensive personnel",
+      "source": "Participation",
+      "column": "defense_personnel",
+      "seasons": "2016\u20132025",
+      "missing": 17.214,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Position counts do not identify a front."
+    },
+    {
+      "metric": "Offensive personnel",
+      "source": "Participation",
+      "column": "offense_personnel",
+      "seasons": "2016\u20132025",
+      "missing": 17.214,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Provider strings, including special teams and unusual packages."
+    },
+    {
+      "metric": "Box count",
+      "source": "Participation",
+      "column": "defenders_in_box",
+      "seasons": "2016\u20132025",
+      "missing": 18.508,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Count only, no alignment."
+    },
+    {
+      "metric": "Formation",
+      "source": "Participation",
+      "column": "offense_formation",
+      "seasons": "2016\u20132025",
+      "missing": 25.199,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Vocabulary changes by provider."
+    },
+    {
+      "metric": "Pass rushers",
+      "source": "Participation",
+      "column": "number_of_pass_rushers",
+      "seasons": "2016\u20132025",
+      "missing": 41.168,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Count is not a blitz flag."
+    },
+    {
+      "metric": "QB pressure",
+      "source": "Participation",
+      "column": "was_pressure",
+      "seasons": "2016\u20132025",
+      "missing": 43.854,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Charted indicator, not inferred from sacks."
+    },
+    {
+      "metric": "Primary route type",
+      "source": "Participation",
+      "column": "route",
+      "seasons": "2016\u20132025",
+      "missing": 61.304,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Primary receiver only."
+    },
+    {
+      "metric": "Offensive players on field",
+      "source": "Participation",
+      "column": "offense_players",
+      "seasons": "2016\u20132025",
+      "missing": 6.093,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "On-field IDs do not establish routes."
+    },
+    {
+      "metric": "Defensive players on field",
+      "source": "Participation",
+      "column": "defense_players",
+      "seasons": "2016\u20132025",
+      "missing": 6.091,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "On-field IDs do not establish assignments."
+    },
+    {
+      "metric": "Throw time",
+      "source": "Participation",
+      "column": "time_to_throw",
+      "seasons": "2016\u20132025",
+      "missing": 60.1,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Timing only."
+    },
+    {
+      "metric": "NGS air yards",
+      "source": "Participation",
+      "column": "ngs_air_yards",
+      "seasons": "2016\u20132022",
+      "missing": 73.067,
+      "frequency": "After postseason since 2023; earlier NGS archive",
+      "note": "Provider-specific depth."
+    },
+    {
+      "metric": "QB alignment",
+      "source": "FTN",
+      "column": "qb_location",
+      "seasons": "2022\u20132026",
+      "missing": 21.542,
+      "frequency": "Several times daily in season",
+      "note": "U under center, S shotgun, P pistol."
+    },
+    {
+      "metric": "FTN box count",
+      "source": "FTN",
+      "column": "n_defense_box",
+      "seasons": "2022\u20132026",
+      "missing": 0.0,
+      "frequency": "Several times daily in season",
+      "note": "Separate provider definition."
+    },
+    {
+      "metric": "Pre-snap motion",
+      "source": "FTN",
+      "column": "is_motion",
+      "seasons": "2022\u20132026",
+      "missing": 0.0,
+      "frequency": "Several times daily in season",
+      "note": "No player alignment trajectory."
+    },
+    {
+      "metric": "Play action",
+      "source": "FTN",
+      "column": "is_play_action",
+      "seasons": "2022\u20132026",
+      "missing": 0.0,
+      "frequency": "Several times daily in season",
+      "note": "Charted flag."
+    },
+    {
+      "metric": "Run-pass option",
+      "source": "FTN",
+      "column": "is_rpo",
+      "seasons": "2022\u20132026",
+      "missing": 0.0,
+      "frequency": "Several times daily in season",
+      "note": "Charted flag."
+    },
+    {
+      "metric": "Blitzers",
+      "source": "FTN",
+      "column": "n_blitzers",
+      "seasons": "2022\u20132026",
+      "missing": 0.0,
+      "frequency": "Several times daily in season",
+      "note": "Positive count indicates blitzers."
+    },
+    {
+      "metric": "FTN pass rushers",
+      "source": "FTN",
+      "column": "n_pass_rushers",
+      "seasons": "2022\u20132026",
+      "missing": 0.644,
+      "frequency": "Several times daily in season",
+      "note": "Includes non-blitz rushers."
+    },
+    {
+      "metric": "Backfield size",
+      "source": "FTN",
+      "column": "n_offense_backfield",
+      "seasons": "2022\u20132026",
+      "missing": 1.64,
+      "frequency": "Several times daily in season",
+      "note": "Count only."
+    },
+    {
+      "metric": "Shotgun",
+      "source": "Play by play",
+      "column": "shotgun",
+      "seasons": "2016\u20132026",
+      "missing": 0.0,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Zero alone does not prove under center."
+    },
+    {
+      "metric": "Pass location",
+      "source": "Play by play",
+      "column": "pass_location",
+      "seasons": "2016\u20132026",
+      "missing": 61.372,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Left, middle or right."
+    },
+    {
+      "metric": "Pass depth category",
+      "source": "Play by play",
+      "column": "pass_length",
+      "seasons": "2016\u20132026",
+      "missing": 61.372,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Short or deep."
+    },
+    {
+      "metric": "Pass depth",
+      "source": "Play by play",
+      "column": "air_yards",
+      "seasons": "2016\u20132026",
+      "missing": 61.217,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Yards relative to line of scrimmage."
+    },
+    {
+      "metric": "Run direction",
+      "source": "Play by play",
+      "column": "run_location",
+      "seasons": "2016\u20132026",
+      "missing": 70.686,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Does not establish blocking concept."
+    },
+    {
+      "metric": "Run gap",
+      "source": "Play by play",
+      "column": "run_gap",
+      "seasons": "2016\u20132026",
+      "missing": 78.655,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Does not establish blocking concept."
+    },
+    {
+      "metric": "Play EPA",
+      "source": "Play by play",
+      "column": "epa",
+      "seasons": "2016\u20132026",
+      "missing": 1.147,
+      "frequency": "After game windows; recheck Thursday",
+      "note": "Post-play result, never a same-play input."
+    },
+    {
+      "metric": "Historical spread",
+      "source": "Schedules",
+      "column": "spread_line",
+      "seasons": "2016\u20132026",
+      "missing": 1.055,
+      "frequency": "On changes, minutes on game days",
+      "note": "Home favorite positive. No point-in-time quote history."
+    },
+    {
+      "metric": "Historical total",
+      "source": "Schedules",
+      "column": "total_line",
+      "seasons": "2016\u20132026",
+      "missing": 1.055,
+      "frequency": "On changes, minutes on game days",
+      "note": "No line movement or guaranteed quote time."
+    },
+    {
+      "metric": "Game result",
+      "source": "Schedules",
+      "column": "result",
+      "seasons": "2016\u20132026",
+      "missing": 2.11,
+      "frequency": "On changes, minutes on game days",
+      "note": "Includes scheduled games without results."
+    },
+    {
+      "metric": "Offense and defense EPA by coverage",
+      "source": "Joined plays",
+      "column": "coverage_epa",
+      "seasons": "2018\u20132025",
+      "missing": 68.919,
+      "frequency": "After both sources arrive",
+      "note": "Eligibility only: unique game/play match, labeled coverage, both teams and EPA. Group by posteam or defteam. No efficiency estimate fitted."
+    }
+  ],
+  "unavailable": {
+    "Middle field open / closed": "No direct safety shell. Coverage family cannot verify rotation or presnap structure.",
+    "Defensive front": "No front or technique label. Box counts are distinct.",
+    "Run concept": "No verified gap, zone or blocking-scheme tag.",
+    "Receiver alignment": "No per-snap slot, wide or split coordinates.",
+    "Route participation": "No complete per-receiver routes-run indicator.",
+    "All receiver route types": "Primary route only."
+  },
+  "labels": [
+    [
+      "2_MAN",
+      "defense_coverage_type",
+      "2018\u20132025",
+      6134
+    ],
+    [
+      "BLOWN",
+      "defense_coverage_type",
+      "2023\u20132025",
+      101
+    ],
+    [
+      "COMBO",
+      "defense_coverage_type",
+      "2023\u20132025",
+      1746
+    ],
+    [
+      "COVER_0",
+      "defense_coverage_type",
+      "2018\u20132025",
+      6866
+    ],
+    [
+      "COVER_1",
+      "defense_coverage_type",
+      "2018\u20132025",
+      45902
+    ],
+    [
+      "COVER_2",
+      "defense_coverage_type",
+      "2018\u20132025",
+      25747
+    ],
+    [
+      "COVER_3",
+      "defense_coverage_type",
+      "2018\u20132025",
+      44096
+    ],
+    [
+      "COVER_4",
+      "defense_coverage_type",
+      "2018\u20132025",
+      19202
+    ],
+    [
+      "COVER_6",
+      "defense_coverage_type",
+      "2018\u20132025",
+      10196
+    ],
+    [
+      "COVER_9",
+      "defense_coverage_type",
+      "2023\u20132025",
+      1354
+    ],
+    [
+      "PREVENT",
+      "defense_coverage_type",
+      "2018\u20132022",
+      431
+    ],
+    [
+      "MAN_COVERAGE",
+      "defense_man_zone_type",
+      "2018\u20132025",
+      58902
+    ],
+    [
+      "ZONE_COVERAGE",
+      "defense_man_zone_type",
+      "2018\u20132025",
+      102873
+    ]
+  ],
+  "errors": [],
+  "issues": [
+    [
+      "Participation",
+      2024,
+      "number_of_pass_rushers_out_of_range",
+      1
+    ],
+    [
+      "Participation",
+      2023,
+      "number_of_pass_rushers_out_of_range",
+      1
+    ],
+    [
+      "FTN",
+      2022,
+      "n_defense_box_out_of_range",
+      1
+    ],
+    [
+      "FTN",
+      2023,
+      "n_pass_rushers_out_of_range",
+      1
+    ],
+    [
+      "FTN",
+      2024,
+      "n_pass_rushers_out_of_range",
+      1
+    ],
+    [
+      "FTN",
+      2026,
+      "n_blitzers_out_of_range",
+      2
+    ],
+    [
+      "FTN",
+      2026,
+      "n_pass_rushers_out_of_range",
+      2
+    ],
+    [
+      "Depth charts",
+      2016,
+      "Exact duplicate rows beyond first",
+      53
+    ],
+    [
+      "Depth charts",
+      2017,
+      "Exact duplicate rows beyond first",
+      102
+    ],
+    [
+      "Depth charts",
+      2018,
+      "Exact duplicate rows beyond first",
+      123
+    ],
+    [
+      "Depth charts",
+      2019,
+      "Exact duplicate rows beyond first",
+      170
+    ],
+    [
+      "Depth charts",
+      2020,
+      "Exact duplicate rows beyond first",
+      85
+    ],
+    [
+      "Depth charts",
+      2021,
+      "Exact duplicate rows beyond first",
+      145
+    ],
+    [
+      "Depth charts",
+      2022,
+      "Exact duplicate rows beyond first",
+      171
+    ],
+    [
+      "Depth charts",
+      2023,
+      "Exact duplicate rows beyond first",
+      182
+    ],
+    [
+      "Depth charts",
+      2024,
+      "Exact duplicate rows beyond first",
+      207
+    ]
+  ]
+}

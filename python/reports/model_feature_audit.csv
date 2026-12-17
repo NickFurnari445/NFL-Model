@@ -1,0 +1,183 @@
+feature,models,decision
+o_epa,M3 M4,season and/or rolling input
+o_pass_epa,M3 M4,season and/or rolling input and prior QB starts
+o_rush_epa,M3 M4,season and/or rolling input
+o_success,M3 M4,season and/or rolling input and prior QB starts
+o_pass_success,"",excluded to limit redundancy or scope
+o_rush_success,"",excluded to limit redundancy or scope
+o_explosive,M3 M4,season and/or rolling input
+o_early_epa,"",excluded to limit redundancy or scope
+o_third_down,"",excluded to limit redundancy or scope
+o_red_zone_epa,"",excluded to limit redundancy or scope
+o_yards,M2,season and/or rolling input
+o_pressure,"",charting delay or deferred scheme modeling
+o_sack,M3 M4,season and/or rolling input
+o_turnover,M2,season and/or rolling input
+o_interception,"",excluded to limit redundancy or scope
+o_cpoe,M3 M4,season and/or rolling input
+o_adot,"",excluded to limit redundancy or scope
+o_yac,"",excluded to limit redundancy or scope
+o_proe,M3 M4,season and/or rolling input
+o_neutral_pass,"",excluded to limit redundancy or scope
+o_neutral_pace,M3 M4,season and/or rolling input
+o_points,M2,season and/or rolling input
+o_plays,"",excluded to limit redundancy or scope
+o_possessions,M3 M4,season and/or rolling input
+o_points_drive,"",excluded to limit redundancy or scope
+o_special_epa,"",excluded to limit redundancy or scope
+d_epa,M3 M4,season and/or rolling input
+d_pass_epa,M3 M4,season and/or rolling input
+d_rush_epa,M3 M4,season and/or rolling input
+d_success,M3 M4,season and/or rolling input
+d_pass_success,"",excluded to limit redundancy or scope
+d_rush_success,"",excluded to limit redundancy or scope
+d_explosive,M3 M4,season and/or rolling input
+d_early_epa,"",excluded to limit redundancy or scope
+d_third_down,"",excluded to limit redundancy or scope
+d_red_zone_epa,"",excluded to limit redundancy or scope
+d_yards,M2,season and/or rolling input
+d_pressure,"",charting delay or deferred scheme modeling
+d_sack,M3 M4,season and/or rolling input
+d_turnover,M2,season and/or rolling input
+d_interception,"",excluded to limit redundancy or scope
+d_cpoe,M3 M4,season and/or rolling input
+d_adot,"",excluded to limit redundancy or scope
+d_yac,"",excluded to limit redundancy or scope
+d_proe,M3 M4,season and/or rolling input
+d_neutral_pass,"",excluded to limit redundancy or scope
+d_neutral_pace,M3 M4,season and/or rolling input
+d_points,M2,season and/or rolling input
+d_plays,"",excluded to limit redundancy or scope
+d_possessions,M3 M4,season and/or rolling input
+d_points_drive,"",excluded to limit redundancy or scope
+d_special_epa,"",excluded to limit redundancy or scope
+player.attempts,"",player models deferred
+player.carries,"",player models deferred
+player.targets,M4,only prior target volume for personnel continuity
+player.receptions,"",player models deferred
+player.passing_yards,"",player models deferred
+player.rushing_yards,"",player models deferred
+player.receiving_yards,"",player models deferred
+player.passing_tds,"",player models deferred
+player.rushing_tds,"",player models deferred
+player.receiving_tds,"",player models deferred
+player.fantasy_points,"",player models deferred
+player.fantasy_points_ppr,"",player models deferred
+player.snap_share,M4,previous game offensive appearance only
+player.target_share,"",player models deferred
+player.carry_share,"",player models deferred
+player.opportunity_share,"",player models deferred
+player.rz_share,"",player models deferred
+player.yards_attempt,"",player models deferred
+player.yards_carry,"",player models deferred
+player.yards_target,"",player models deferred
+player.catch_rate,"",player models deferred
+player.air_share,"",player models deferred
+player.adot,"",player models deferred
+player.wopr,"",player models deferred
+player.half_ppr,"",player models deferred
+player.absence_delta,"",player models deferred
+scheme.coverage.frequency,"",charting delay or deferred scheme modeling
+scheme.coverage.epa,"",charting delay or deferred scheme modeling
+scheme.coverage.success,"",charting delay or deferred scheme modeling
+scheme.man_zone.frequency,"",charting delay or deferred scheme modeling
+scheme.man_zone.epa,"",charting delay or deferred scheme modeling
+scheme.man_zone.success,"",charting delay or deferred scheme modeling
+scheme.shell_proxy.frequency,"",charting delay or deferred scheme modeling
+scheme.shell_proxy.epa,"",charting delay or deferred scheme modeling
+scheme.shell_proxy.success,"",charting delay or deferred scheme modeling
+scheme.off_personnel.frequency,"",charting delay or deferred scheme modeling
+scheme.off_personnel.epa,"",charting delay or deferred scheme modeling
+scheme.off_personnel.success,"",charting delay or deferred scheme modeling
+scheme.def_personnel.frequency,"",charting delay or deferred scheme modeling
+scheme.def_personnel.epa,"",charting delay or deferred scheme modeling
+scheme.def_personnel.success,"",charting delay or deferred scheme modeling
+scheme.formation.frequency,"",charting delay or deferred scheme modeling
+scheme.formation.epa,"",charting delay or deferred scheme modeling
+scheme.formation.success,"",charting delay or deferred scheme modeling
+scheme.motion.frequency,"",charting delay or deferred scheme modeling
+scheme.motion.epa,"",charting delay or deferred scheme modeling
+scheme.motion.success,"",charting delay or deferred scheme modeling
+scheme.play_action.frequency,"",charting delay or deferred scheme modeling
+scheme.play_action.epa,"",charting delay or deferred scheme modeling
+scheme.play_action.success,"",charting delay or deferred scheme modeling
+scheme.rpo.frequency,"",charting delay or deferred scheme modeling
+scheme.rpo.epa,"",charting delay or deferred scheme modeling
+scheme.rpo.success,"",charting delay or deferred scheme modeling
+scheme.blitz.frequency,"",charting delay or deferred scheme modeling
+scheme.blitz.epa,"",charting delay or deferred scheme modeling
+scheme.blitz.success,"",charting delay or deferred scheme modeling
+scheme.pressure.frequency,"",charting delay or deferred scheme modeling
+scheme.pressure.epa,"",charting delay or deferred scheme modeling
+scheme.pressure.success,"",charting delay or deferred scheme modeling
+scheme.box_participation.frequency,"",charting delay or deferred scheme modeling
+scheme.box_participation.epa,"",charting delay or deferred scheme modeling
+scheme.box_participation.success,"",charting delay or deferred scheme modeling
+scheme.box_ftn.frequency,"",charting delay or deferred scheme modeling
+scheme.box_ftn.epa,"",charting delay or deferred scheme modeling
+scheme.box_ftn.success,"",charting delay or deferred scheme modeling
+scheme.rush_box.frequency,"",charting delay or deferred scheme modeling
+scheme.rush_box.epa,"",charting delay or deferred scheme modeling
+scheme.rush_box.success,"",charting delay or deferred scheme modeling
+scheme.rush_box_participation.frequency,"",charting delay or deferred scheme modeling
+scheme.rush_box_participation.epa,"",charting delay or deferred scheme modeling
+scheme.rush_box_participation.success,"",charting delay or deferred scheme modeling
+scheme.pass_depth.frequency,"",charting delay or deferred scheme modeling
+scheme.pass_depth.epa,"",charting delay or deferred scheme modeling
+scheme.pass_depth.success,"",charting delay or deferred scheme modeling
+scheme.pass_location.frequency,"",charting delay or deferred scheme modeling
+scheme.pass_location.epa,"",charting delay or deferred scheme modeling
+scheme.pass_location.success,"",charting delay or deferred scheme modeling
+scheme.direction.frequency,"",charting delay or deferred scheme modeling
+scheme.direction.epa,"",charting delay or deferred scheme modeling
+scheme.direction.success,"",charting delay or deferred scheme modeling
+scheme.gap.frequency,"",charting delay or deferred scheme modeling
+scheme.gap.epa,"",charting delay or deferred scheme modeling
+scheme.gap.success,"",charting delay or deferred scheme modeling
+scheme.shotgun.frequency,"",charting delay or deferred scheme modeling
+scheme.shotgun.epa,"",charting delay or deferred scheme modeling
+scheme.shotgun.success,"",charting delay or deferred scheme modeling
+scheme.qb_location.frequency,"",charting delay or deferred scheme modeling
+scheme.qb_location.epa,"",charting delay or deferred scheme modeling
+scheme.qb_location.success,"",charting delay or deferred scheme modeling
+matchup.o_rate,"",charting delay or deferred scheme modeling
+matchup.d_rate,"",charting delay or deferred scheme modeling
+matchup.o_epa,"",charting delay or deferred scheme modeling
+matchup.d_epa,"",charting delay or deferred scheme modeling
+matchup.o_adj,"",charting delay or deferred scheme modeling
+matchup.d_adj,"",charting delay or deferred scheme modeling
+matchup.o_rate_adj,"",charting delay or deferred scheme modeling
+matchup.d_rate_adj,"",charting delay or deferred scheme modeling
+matchup.weighted_offense,"",charting delay or deferred scheme modeling
+matchup.weighted_allowed,"",charting delay or deferred scheme modeling
+matchup.relative_offense,"",charting delay or deferred scheme modeling
+matchup.relative_allowed,"",charting delay or deferred scheme modeling
+matchup.shrunk_offense,"",charting delay or deferred scheme modeling
+matchup.shrunk_allowed,"",charting delay or deferred scheme modeling
+matchup.shrunk_relative_offense,"",charting delay or deferred scheme modeling
+matchup.shrunk_relative_allowed,"",charting delay or deferred scheme modeling
+matchup.efficiency_product,"",charting delay or deferred scheme modeling
+matchup.relative_product,"",charting delay or deferred scheme modeling
+matchup.adjusted_product,"",charting delay or deferred scheme modeling
+rating.offense.epa,M4,pre-cutoff simultaneous ridge
+rating.defense.epa,M4,pre-cutoff simultaneous ridge
+rating.offense.pass_epa,M4,pre-cutoff simultaneous ridge
+rating.defense.pass_epa,M4,pre-cutoff simultaneous ridge
+rating.offense.rush_epa,M4,pre-cutoff simultaneous ridge
+rating.defense.rush_epa,M4,pre-cutoff simultaneous ridge
+rating.offense.success,M4,pre-cutoff simultaneous ridge
+rating.defense.success,M4,pre-cutoff simultaneous ridge
+player_split.coverage.epa,"",excluded to limit redundancy or scope
+player_split.coverage.success,"",excluded to limit redundancy or scope
+player_split.man_zone.epa,"",excluded to limit redundancy or scope
+player_split.man_zone.success,"",excluded to limit redundancy or scope
+player_split.pressure.epa,"",charting delay or deferred scheme modeling
+player_split.pressure.success,"",charting delay or deferred scheme modeling
+player_split.blitz.epa,"",excluded to limit redundancy or scope
+player_split.blitz.success,"",excluded to limit redundancy or scope
+player_split.passer_id.epa,"",excluded to limit redundancy or scope
+player_split.passer_id.success,"",excluded to limit redundancy or scope
+personnel.snapshot,"",inconsistent historical publication metadata
+personnel.injury,"",inconsistent historical publication metadata
+market.spread_line,"","no quote timestamp, benchmark only"
+market.total_line,"","no quote timestamp, benchmark only"
